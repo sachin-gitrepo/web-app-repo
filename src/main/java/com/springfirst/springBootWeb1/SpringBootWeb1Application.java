@@ -1,0 +1,15 @@
+package com.springfirst.springBootWeb1;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class SpringBootWeb1Application {
+
+	public static void main(String[] args) {
+      //<version>3.4.2</version>
+		SpringApplication.run(SpringBootWeb1Application.class, args);
+		System.out.println("hello.....");
+	}
+
+}
